@@ -1,0 +1,4 @@
+interface:
+  display_name: "赵冰老师讲书稿"
+  short_description: "根据用户提供的原书，以赵冰老师讲书风格撰写可直接朗读的完整中文讲稿"
+  default_prompt: "请使用 $zhaobing-jiangshu，基于我提供的书写一篇完整讲书稿。"
